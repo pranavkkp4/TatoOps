@@ -1,0 +1,12 @@
+gate_id,terminal,max_class,intl_ok,remote
+G01,B,S,1,0
+G02,A,S,0,0
+G03,A,M,1,0
+G04,C,S,1,0
+G05,B,M,1,0
+G06,A,L,1,0
+G07,C,S,0,0
+G08,C,L,1,0
+G09,A,L,1,0
+G10,A,S,1,0
+RAMP,R,L,1,1

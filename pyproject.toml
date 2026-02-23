@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tatoops"
+version = "0.1.0"
+description = "TatoOps: Airline-style gate assignment optimization + simulation validation (OR-Tools MILP/CP-SAT)."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name="Pranav Kumar Kaliaperumal"}]
+dependencies = [
+  "pandas>=2.0",
+  "numpy>=1.24",
+  "ortools>=9.7",
+  "pydantic>=2.0",
+  "typer>=0.9",
+  "rich>=13.0",
+  "streamlit>=1.30",
+  "plotly>=5.0"
+]
+
+[project.optional-dependencies]
+pulp = ["pulp>=2.8"]
+gurobi = ["gurobipy>=11.0"]
+
+[project.scripts]
+tatoops = "tatoops.cli:app"
